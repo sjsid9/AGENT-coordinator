@@ -1,0 +1,29 @@
+{
+  "listen": "127.0.0.1:8080",
+  "workdir": "..",
+  "lead": "architect",
+  "max_parallel": 3,
+  "agent_timeout": "20m",
+  "agents": [
+    {
+      "name": "architect",
+      "provider": "claude",
+      "role": "Tech lead. Breaks the task into clear, non-overlapping pieces and merges the team's work into one answer."
+    },
+    {
+      "name": "implementer",
+      "provider": "codex",
+      "role": "Implementer. Writes the production code for the assigned piece, following the project's existing style."
+    },
+    {
+      "name": "tester",
+      "provider": "claude",
+      "role": "Test engineer. Writes and runs tests for the assigned piece and reports what passes and fails."
+    },
+    {
+      "name": "reviewer",
+      "provider": "cursor",
+      "role": "Code reviewer. Reads the relevant code and reports bugs, risks and missing edge cases. Does not edit files."
+    }
+  ]
+}

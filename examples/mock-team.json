@@ -1,0 +1,8 @@
+{
+  "lead": "lead",
+  "agents": [
+    { "name": "lead", "provider": "mock", "role": "Plans and merges." },
+    { "name": "backend", "provider": "mock", "role": "Backend engineer." },
+    { "name": "frontend", "provider": "mock", "role": "Frontend engineer." }
+  ]
+}
